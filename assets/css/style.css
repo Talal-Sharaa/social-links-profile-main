@@ -56,7 +56,7 @@ body {
 
 .card_bio {
   font-size: 14px;
-  color: var(--text-color);
+  color: rgba(255, 255, 255, 0.7);
   margin: 3vh 0;
 }
 
